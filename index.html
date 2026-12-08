@@ -909,6 +909,10 @@
   }
   .project__body > *{min-width:0}
   .project__desc{font-size:1.12rem;line-height:1.65;letter-spacing:-0.015em}
+  /* 회고 (2026-12-09) */
+  .retro__text{margin-top:1.6rem;max-width:40em}
+  .retro__text p{font-size:1.12rem;line-height:1.75;letter-spacing:-0.015em}
+  .retro__text p + p{margin-top:1rem}
   .project__links{justify-content:flex-start;margin-top:1.75rem}
   .specs{
     margin-top:2rem;
@@ -1332,6 +1336,7 @@
         <a href="#about" data-en="About">소개</a>
         <a href="#interests" data-en="Interests">관심사</a>
         <a href="#project" data-en="Project">프로젝트</a>
+        <a href="#retro" data-en="Retrospective">회고</a>
         <a href="#contact" data-en="Contact">연락처</a>
         <span class="nav__toggles">
           <button type="button" class="voice-toggle" id="voiceToggle" aria-pressed="false" aria-label="스크롤 음성 안내 켜기">
@@ -1352,7 +1357,8 @@
       <a href="#about" style="--mi:0" data-en="About">소개</a>
       <a href="#interests" style="--mi:1" data-en="Interests">관심사</a>
       <a href="#project" style="--mi:2" data-en="Project">프로젝트</a>
-      <a href="#contact" style="--mi:3" data-en="Contact">연락처</a>
+      <a href="#retro" style="--mi:3" data-en="Retrospective">회고</a>
+      <a href="#contact" style="--mi:4" data-en="Contact">연락처</a>
     </nav>
   </div>
 
@@ -1449,11 +1455,12 @@
               </div>
               <div style="--sd:.4s">
                 <dt data-en="Status">현재</dt>
-                <dd data-en="Live and deployed — capture, OCR, sharing and archive all working end to end (2026.10)">배포 완료 — 캡처·인식부터 공유·보관함까지 전체 흐름 동작 (2026.10)</dd>
+                <dd data-en="Final version deployed — capture, OCR, sharing, archive and settlement receipts all working end to end (2026.12)">최종본 배포 — 캡처·인식부터 공유·보관함·정산 영수증까지 전체 흐름 동작 (2026.12)</dd>
               </div>
             </dl>
             <div class="btn-row project__links">
-              <a class="btn" href="https://soom260.github.io/kreceipt/" target="_blank" rel="noopener noreferrer" data-en="Try kreceipt">kreceipt 써보기</a>
+              <a class="btn" href="https://kreceipt.vercel.app/" target="_blank" rel="noopener noreferrer" data-en="Try kreceipt">kreceipt 써보기</a>
+              <a class="btn btn--ghost" href="https://github.com/Soom260/kreceipt" target="_blank" rel="noopener noreferrer" data-en="Repository">저장소 보기</a>
             </div>
           </div>
         </div>
@@ -1479,11 +1486,26 @@
       </div>
     </section>
 
+    <section class="band" id="retro" data-narrate="회고 섹션. 한 학기를 돌아보며. 두루뭉술하던 흥미들이 하나로 엮여 진로가 된 한 학기였습니다. 전공 수업에서는 많은 것을 배웠고, 교양 수업에서는 다양한 시각을 얻었습니다. 그렇게 쌓은 식견을 바탕으로 결과물을 직접 여러 번 만들어 볼 수 있었습니다. 그 경험을 가능하게 해 주신 기술개발연구프로젝트 이동현 교수님께 감사드립니다. 지금까지 보낸 학기 중 가장 생산적이었고, 가장 많이 도전해 본 학기였습니다." data-narrate-en="Retrospective section. Looking back on the semester. A semester that wove my scattered interests together into a career path. My major courses taught me a great deal, and my general courses gave me new perspectives. Building on that, I got to make many things with my own hands. I am grateful to my professor in the Technology Development Research Project course for making that possible. It was my most productive semester so far, and the one where I took on the most challenges.">
+      <div class="container reveal">
+        <div class="sec-head">
+          <span class="sec-num" aria-hidden="true">04</span>
+          <p class="eyebrow" data-en="Retrospective">회고</p>
+        </div>
+        <h2 data-split="char" data-en="Looking back on the semester">한 학기를 돌아보며</h2>
+        <div class="retro__text">
+          <p data-en="A semester that wove my scattered interests together into a career path.">두루뭉술하던 흥미들이 하나로 엮여 진로가 된 한 학기였습니다.</p>
+          <p data-en="My major courses taught me a great deal, and my general courses gave me new perspectives. Building on that, I got to make many things with my own hands. I am grateful to my professor in the Technology Development Research Project course for making that possible.">전공 수업에서는 많은 것을 배웠고, 교양 수업에서는 다양한 시각을 얻었습니다. 그렇게 쌓은 식견을 바탕으로 결과물을 직접 여러 번 만들어 볼 수 있었습니다. 그 경험을 가능하게 해 주신 기술개발연구프로젝트 이동현 교수님께 감사드립니다.</p>
+          <p data-en="It was my most productive semester so far, and the one where I took on the most challenges.">지금까지 보낸 학기 중 가장 생산적이었고, 가장 많이 도전해 본 학기였습니다.</p>
+        </div>
+      </div>
+    </section>
+
     <section class="band band--dark contact" id="contact" data-narrate="연락처 섹션. 함께 이야기해요. 제안이나 문의는 이메일로 편하게 연락 주세요. 이메일 버튼과 깃허브 버튼이 있습니다." data-narrate-en="Contact section. Let's talk. For proposals or questions, feel free to reach out by email. There is an email button and a GitHub button.">
       <div class="halo" aria-hidden="true"></div>
       <div class="container reveal">
         <div class="sec-head">
-          <span class="sec-num" aria-hidden="true">04</span>
+          <span class="sec-num" aria-hidden="true">05</span>
           <p class="eyebrow" data-en="Contact">연락처</p>
         </div>
         <h2 class="contact__title" data-split="char" data-en="Let's talk">함께 이야기해요</h2>
